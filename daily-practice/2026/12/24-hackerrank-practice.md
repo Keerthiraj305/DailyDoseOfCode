@@ -1,6 +1,6 @@
 # HackerRank practice · Day 5
 
-24 December 2026 · Python 3 · AI-generated practice
+24 December 2026 · Python 3
 
 Try the public problems first. Each example shows the function arguments followed by the expected return value.
 
@@ -29,7 +29,7 @@ Try the public problems first. Each example shows the function arguments followe
 Save the code as `hackerrank_day_05.py` and run `python3 hackerrank_day_05.py`. All 13 sample cases and 10 extra cases passed locally. HackerRank did not judge these solutions.
 
 ```python
-"""HackerRank practice | Day 5 | 24 December 2026 | AI-generated practice
+"""HackerRank practice | Day 5 | 24 December 2026
 
 Run offline with python3 hackerrank_day_05.py
 Each function returns the answer for one case. Tests use only the standard

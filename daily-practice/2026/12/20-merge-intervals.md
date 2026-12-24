@@ -71,5 +71,3 @@ if __name__ == "__main__":
 Sorting takes **O(n log n)** time. The scan takes **O(n)** time. The sorted copy uses **O(n)** extra space.
 
 </details>
-
-*AI-generated practice question and solution.*

@@ -1,6 +1,6 @@
 # Which bike stations need a refill?
 
-22 December 2026 · Medium · SQL (SQLite 3.25+) · AI-generated practice
+22 December 2026 · Medium · SQL (SQLite 3.25+)
 
 A campus bike-share van is about to leave the depot. Each station reports how many bikes are available, but reports can arrive late and sensors sometimes send corrections. The driver wants a delivery list with the largest shortages first.
 

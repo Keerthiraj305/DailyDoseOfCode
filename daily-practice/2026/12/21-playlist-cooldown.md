@@ -1,6 +1,6 @@
 # Which track returns too soon?
 
-21 December 2026 · Easy · Java 17+ · AI-generated practice
+21 December 2026 · Easy · Java 17+
 
 A campus radio station is checking its playlist before a live show. A track may play again only after at least `k` other plays have finished. Exactly `k` is enough.
 

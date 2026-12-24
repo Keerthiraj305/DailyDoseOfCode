@@ -1,6 +1,6 @@
 # HackerRank practice · Day 4
 
-23 December 2026 · Python 3 · AI-generated practice
+23 December 2026 · Python 3
 
 Try each public challenge before opening the hints. The examples show function inputs and expected return values.
 
